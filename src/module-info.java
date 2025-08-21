@@ -1,0 +1,8 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+class AI_Assignments {
+}
